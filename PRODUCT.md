@@ -37,7 +37,7 @@ Uma clínica de pequena dimensão que reúne num só espaço muitas valências (
 - **Regulação ERS (DL 238/2015, Reg. 1058/2016)**: o rodapé tem de mostrar firma, NIF, n.º de registo ERS, n.º da licença de funcionamento; profissionais identificados com cédula. Nunca prometer resultados nem curas. Nunca oferecer serviços de saúde como prémio.
 - RGPD: não pedir dados de diagnóstico em formulários; consentimento explícito.
 - Preços não são públicos; não mostrar preços.
-- **Confirmado pelo utilizador (chat, nov. 2026)**: telefone e WhatsApp 963 108 844; email fisiostudioab@gmail.com; horário seg-sex 9h-20h, sábado por marcação, domingo encerrado; NIF 518753034; registo ERS 182197; morada da clínica Urbanização Vale da Fonte, Rua dos Costas, Lote 4, 2415-567 Leiria; sede Praceta da Fonte, n.º 26, Lote 18, R/C Dto, 2410-261 Leiria.
+- **Confirmado pelo utilizador (chat, nov. 2026)**: telefone e WhatsApp 963 108 844; email fisiostudioab@gmail.com; horário seg-sex 9h-20h, sábado por marcação, domingo encerrado; NIF 518753034; registo ERS 182197; morada da clínica Urbanização Vale da Fonte, Rua dos Costas, R. do Vale Sepal 4, 2415-567 Leiria; sede Praceta da Fonte, n.º 26, Lote 18, R/C Dto, 2410-261 Leiria.
 - **Omitido por decisão do utilizador**: n.º da licença de funcionamento (não disponível) e nomes/cédulas da equipa (equipa mostrada por especialidade).
 
 ## Brand Commitments

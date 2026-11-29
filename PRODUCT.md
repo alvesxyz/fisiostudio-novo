@@ -52,7 +52,8 @@ Uma clínica de pequena dimensão que reúne num só espaço muitas valências (
 - Fidelização ~95% é estimativa interna: não usar como dado público.
 - Evidência científica para lares: exercício reduz quedas em lares durante o programa (Dyer et al., 2023, razão de taxas 0,68), por isso modelo regular.
 - Saúde pélvica: incontinência urinária afeta até 1/3 das mulheres em Portugal e poucas procuram tratamento (Silva et al., 2021).
-- **Ausentes, não inventar**: fotografias reais, testemunhos textuais, nomes da equipa, preços, data de fundação.
+- Fotografias reais da clínica (espaço, pediatria, aula de mães e bebés, grávida, ventosas) fornecidas pelo utilizador: `assets/img/real-*.jpg`. Autorização das pessoas retratadas a confirmar pela clínica.
+- **Ausentes, não inventar**: testemunhos textuais, nomes da equipa, preços, data de fundação.
 
 ## Product Principles
 

@@ -495,3 +495,6 @@ fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 0.25rem; }
 .newsletter .form-status--error { background: rgb(255 255 255 / 0.1); color: var(--orange-tint); }
 @media (max-width: 56rem) { .newsletter { grid-template-columns: 1fr; } }
 @media (max-width: 26rem) { .newsletter__row { flex-direction: column; border-radius: var(--r-lg); } .newsletter__row .btn { width: 100%; } }
+
+/* Atalhos no topo de página */
+.jump { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }

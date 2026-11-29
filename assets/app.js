@@ -79,6 +79,14 @@
     });
   }
 
+  // Botões "Pedir proposta" marcam a opção certa no formulário
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-pedido]');
+    if (!b) return;
+    var box = document.querySelector('input[name="pedido"][value="proposta"]');
+    if (box) box.checked = true;
+  });
+
   // Artigos: filtrar por tema
   var filters = document.querySelector('[data-filters]');
   if (filters) {

@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-29T02:37:06.442Z",
+        "reason": "Claude triage: full-bleed sections hold content in .wrap with >=16px gutter"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "lares.html"
+        ],
+        "createdAt": "2026-11-29T02:37:06.448Z",
+        "reason": "Claude triage: full-bleed sections hold content in .wrap with >=16px gutter"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-29T02:44:39.240Z",
+        "reason": "Claude triage, measured: detector compares header/hero text to page ground; measured against the real hero photo with text hidden, worst case nav 4.66:1, h1 4.17:1 (large), subline 8.2:1, mobile >=5.8:1"
+      }
+    ]
+  }
+}

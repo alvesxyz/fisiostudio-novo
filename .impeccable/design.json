@@ -1,0 +1,645 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T02:50:01+00:00",
+  "title": "Design System: FisioStudio",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Linen Ground",
+        "canonical": "oklch(97.3% 0.003 106)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#424241",
+          "#616160",
+          "#828281",
+          "#a5a5a4",
+          "#c9c9c8",
+          "#eeeeee"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Charcoal Ink",
+        "canonical": "oklch(22.6% 0 0)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "oklch(44.9% 0.005 107)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#424240",
+          "#61615f",
+          "#82827f",
+          "#a5a5a2",
+          "#c9c9c7",
+          "#eeeeed"
+        ]
+      },
+      "mute": {
+        "role": "neutral",
+        "displayName": "Warm Mute",
+        "canonical": "oklch(52.3% 0.006 107)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#424240",
+          "#61615e",
+          "#83837e",
+          "#a5a5a2",
+          "#c9c9c6",
+          "#eeeeed"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(89.9% 0.007 107)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#424240",
+          "#61615e",
+          "#83837e",
+          "#a5a5a1",
+          "#c9c9c6",
+          "#eeeeec"
+        ]
+      },
+      "field-stroke": {
+        "role": "neutral",
+        "displayName": "Field Stroke",
+        "canonical": "oklch(64.9% 0.007 107)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#42423f",
+          "#61615e",
+          "#83837e",
+          "#a5a5a1",
+          "#c9c9c6",
+          "#eeefec"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Charcoal Panel",
+        "canonical": "oklch(26.9% 0 0)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "panel-2": {
+        "role": "neutral",
+        "displayName": "Raised Charcoal",
+        "canonical": "oklch(31.3% 0 0)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "on-panel-soft": {
+        "role": "neutral",
+        "displayName": "Panel Soft",
+        "canonical": "oklch(83.5% 0.005 107)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#424240",
+          "#61615e",
+          "#82827f",
+          "#a5a5a2",
+          "#c9c9c7",
+          "#eeeeed"
+        ]
+      },
+      "on-panel-mute": {
+        "role": "neutral",
+        "displayName": "Panel Mute",
+        "canonical": "oklch(68.8% 0.006 107)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#424240",
+          "#61615e",
+          "#83837f",
+          "#a5a5a2",
+          "#c9c9c7",
+          "#eeeeed"
+        ]
+      },
+      "orange": {
+        "role": "primary",
+        "displayName": "Logo Orange",
+        "canonical": "oklch(71.3% 0.166 55)",
+        "tonalRamp": [
+          "#180600",
+          "#3f1900",
+          "#6a2f00",
+          "#994600",
+          "#ca6000",
+          "#e48d4d",
+          "#fdb889",
+          "#ffe3c3"
+        ]
+      },
+      "orange-hover": {
+        "role": "primary",
+        "displayName": "Orange Glow",
+        "canonical": "oklch(76.5% 0.145 60)",
+        "tonalRamp": [
+          "#160700",
+          "#3b1c00",
+          "#643400",
+          "#914d00",
+          "#bf6900",
+          "#da9356",
+          "#f4bc8f",
+          "#ffe6c6"
+        ]
+      },
+      "orange-deep": {
+        "role": "primary",
+        "displayName": "Burnt Orange",
+        "canonical": "oklch(50.5% 0.128 51)",
+        "tonalRamp": [
+          "#160702",
+          "#3a1c08",
+          "#633315",
+          "#8f4d22",
+          "#bd6934",
+          "#d99269",
+          "#f3bb9c",
+          "#ffe5cf"
+        ]
+      },
+      "orange-tint": {
+        "role": "primary",
+        "displayName": "Apricot Wash",
+        "canonical": "oklch(93% 0.041 65)",
+        "tonalRamp": [
+          "#0e0a07",
+          "#2b231c",
+          "#4c3f34",
+          "#6f5e4d",
+          "#947e69",
+          "#b4a190",
+          "#d5c6b9",
+          "#f7ece3"
+        ]
+      },
+      "error": {
+        "role": "status",
+        "displayName": "Alert Red",
+        "canonical": "oklch(46.2% 0.175 27)",
+        "tonalRamp": [
+          "#1a0403",
+          "#43120f",
+          "#712420",
+          "#a33732",
+          "#d64e47",
+          "#f08075",
+          "#ffaea4",
+          "#ffddd5"
+        ]
+      },
+      "error-bg": {
+        "role": "status",
+        "displayName": "Alert Wash",
+        "canonical": "oklch(97.8% 0.011 17)",
+        "tonalRamp": [
+          "#0c0b0b",
+          "#272424",
+          "#464141",
+          "#665f5f",
+          "#898080",
+          "#aaa3a3",
+          "#cdc7c7",
+          "#f1eded"
+        ]
+      },
+      "ok": {
+        "role": "status",
+        "displayName": "Forest",
+        "canonical": "oklch(39.3% 0.09 153)",
+        "tonalRamp": [
+          "#050e07",
+          "#152b1c",
+          "#294b33",
+          "#3f6d4d",
+          "#579268",
+          "#83b290",
+          "#afd4b8",
+          "#ddf6e3"
+        ]
+      },
+      "ok-bg": {
+        "role": "status",
+        "displayName": "Mint Wash",
+        "canonical": "oklch(95.4% 0.02 155)",
+        "tonalRamp": [
+          "#0a0c0a",
+          "#222623",
+          "#3d443f",
+          "#5a645d",
+          "#7a867d",
+          "#9ea8a1",
+          "#c3ccc6",
+          "#eaf0ec"
+        ]
+      },
+      "pitch": {
+        "role": "neutral",
+        "displayName": "Pitch",
+        "canonical": "oklch(0% 0 0)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "hover-wash": {
+        "role": "neutral",
+        "displayName": "Hover Wash",
+        "canonical": "rgb(0 0 0 / 0.06)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "smoke-pill": {
+        "role": "neutral",
+        "displayName": "Smoke Pill",
+        "canonical": "rgb(0 0 0 / 0.28)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline and interior page titles."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section h2s, phase-card and place-panel titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Aside cards, offer steps, footer claim."
+      },
+      "subhead": {
+        "displayName": "Subhead",
+        "purpose": "FAQ questions and place addresses."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running copy at 18px."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Card descriptions, hints, footer; the floor size."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Every pill button label."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav links, phone pill, place tabs, chips."
+      },
+      "label-caps": {
+        "displayName": "Label Caps",
+        "purpose": "Fact-group titles and footer column headings only."
+      },
+      "menu": {
+        "displayName": "Menu",
+        "purpose": "Links in the mobile navigation sheet."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "Name beside the logo in the header pill."
+      },
+      "wordmark-mobile": {
+        "displayName": "Wordmark (mobile)",
+        "purpose": "The wordmark at 56rem and below."
+      }
+    },
+    "shadows": [
+      {
+        "name": "hairline-ring",
+        "value": "inset 0 0 0 1px #deded9",
+        "purpose": "Edge of white cards on the ground (form card, b2b panel)."
+      },
+      {
+        "name": "stroke-ring",
+        "value": "inset 0 0 0 1.5px currentColor",
+        "purpose": "Ghost buttons, orange point rings and step numbers, FAQ toggles."
+      },
+      {
+        "name": "menu-sheet",
+        "value": "0 16px 32px rgb(0 0 0 / 0.18)",
+        "purpose": "Mobile navigation dropdown; the only cast shadow."
+      },
+      {
+        "name": "focus-halo-light",
+        "value": "0 0 0 8px #fff",
+        "purpose": "Halo behind the 3px ink focus outline on light surfaces."
+      },
+      {
+        "name": "focus-halo-dark",
+        "value": "0 0 0 8px #1c1c1c",
+        "purpose": "Halo behind the 3px white focus outline on charcoal and photography."
+      },
+      {
+        "name": "hero-scrim",
+        "value": "linear-gradient(180deg, rgb(0 0 0 / 0.5) 0%, rgb(0 0 0 / 0.42) 35%, rgb(0 0 0 / 0.72) 100%)",
+        "purpose": "Dark gradient over hero photography."
+      },
+      {
+        "name": "hero-scrim-mobile",
+        "value": "linear-gradient(180deg, rgb(0 0 0 / 0.55) 0%, rgb(0 0 0 / 0.55) 50%, rgb(0 0 0 / 0.75) 100%)",
+        "purpose": "Hero scrim at 56rem and below, with the photo reframed to object-position 52% 70%."
+      },
+      {
+        "name": "card-scrim",
+        "value": "linear-gradient(180deg, rgb(0 0 0 / 0.25) 0%, rgb(0 0 0 / 0.6) 45%, rgb(0 0 0 / 0.85) 100%)",
+        "purpose": "Stronger gradient under text on phase photo cards."
+      },
+      {
+        "name": "step-rule",
+        "value": "border-top: 2px solid #1c1c1c",
+        "purpose": "Top rule opening each lares process step; the only rule heavier than a hairline."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The single easing for every transition."
+      },
+      {
+        "name": "state",
+        "value": "0.2s to 0.3s",
+        "purpose": "Color changes on buttons, pills, chips, round buttons; FAQ toggle rotation."
+      },
+      {
+        "name": "press",
+        "value": "scale(0.98)",
+        "purpose": "Active state of pill buttons."
+      },
+      {
+        "name": "photo-zoom",
+        "value": "0.8s, scale 1.04 to 1.05",
+        "purpose": "Hover zoom on phase and service card photos."
+      },
+      {
+        "name": "reveal",
+        "value": "0.9s, opacity 0 and translateY(24px) to rest",
+        "purpose": "Scroll reveal, phase photo cards only."
+      },
+      {
+        "name": "header-drop",
+        "value": "0.35s translateY(-100%) to 0",
+        "purpose": "Fixed header entering after the hero."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition-duration 0.01ms, animation none, reveals visible, scroll-behavior auto",
+        "purpose": "Applied under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "xxs",
+        "value": "24rem"
+      },
+      {
+        "name": "xs",
+        "value": "34rem"
+      },
+      {
+        "name": "phone",
+        "value": "36rem"
+      },
+      {
+        "name": "sm",
+        "value": "40rem"
+      },
+      {
+        "name": "md",
+        "value": "48rem"
+      },
+      {
+        "name": "nav",
+        "value": "56rem"
+      },
+      {
+        "name": "lg",
+        "value": "64rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Book Button",
+      "kind": "button",
+      "refersTo": "button-book",
+      "description": "Logo-orange pill used for every booking action and nothing else.",
+      "html": "<button class=\"ds-btn ds-btn-book\" type=\"button\">Marcar consulta</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.55em; min-height: 3.25rem; padding: 0.8rem 1.6rem; border: 0; border-radius: 999px; font: 600 1.125rem/1.15 'Albert Sans', system-ui, sans-serif; cursor: pointer; transition: background-color 0.25s cubic-bezier(0.16,1,0.3,1), color 0.25s cubic-bezier(0.16,1,0.3,1), transform 0.25s cubic-bezier(0.16,1,0.3,1); } .ds-btn:active { transform: scale(0.98); } .ds-btn:focus-visible { outline: 3px solid #1c1c1c; outline-offset: 3px; box-shadow: 0 0 0 8px #fff; } .ds-btn-book { background: #ef8120; color: #1c1c1c; } .ds-btn-book:hover { background: #f59a47; }"
+    },
+    {
+      "name": "Dark Button",
+      "kind": "button",
+      "refersTo": "button-dark",
+      "description": "Charcoal pill; the default non-booking action on light ground.",
+      "html": "<button class=\"ds-btn-dark\" type=\"button\">Ver todas as perguntas</button>",
+      "css": ".ds-btn-dark { display: inline-flex; align-items: center; min-height: 3.25rem; padding: 0.8rem 1.6rem; border: 0; border-radius: 999px; background: #262626; color: #fff; font: 600 1.125rem/1.15 'Albert Sans', system-ui, sans-serif; cursor: pointer; transition: background-color 0.25s cubic-bezier(0.16,1,0.3,1), transform 0.25s; } .ds-btn-dark:hover { background: #000; } .ds-btn-dark:active { transform: scale(0.98); } .ds-btn-dark:focus-visible { outline: 3px solid #1c1c1c; outline-offset: 3px; box-shadow: 0 0 0 8px #fff; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Transparent pill with a 1.5px inset stroke in the current color; fills on hover.",
+      "html": "<button class=\"ds-btn-ghost\" type=\"button\">Abrir no mapa</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; min-height: 3.25rem; padding: 0.8rem 1.6rem; border: 0; border-radius: 999px; background: transparent; color: #1c1c1c; box-shadow: inset 0 0 0 1.5px currentColor; font: 600 1.125rem/1.15 'Albert Sans', system-ui, sans-serif; cursor: pointer; transition: background-color 0.25s cubic-bezier(0.16,1,0.3,1), color 0.25s cubic-bezier(0.16,1,0.3,1); } .ds-btn-ghost:hover { background: #1c1c1c; color: #fff; } .ds-btn-ghost:focus-visible { outline: 3px solid #1c1c1c; outline-offset: 3px; }"
+    },
+    {
+      "name": "Round Arrow Button",
+      "kind": "button",
+      "refersTo": "round-button",
+      "description": "3rem circular icon button used for the services rail controls on charcoal.",
+      "html": "<div class=\"ds-dark\"><button class=\"ds-round\" type=\"button\" aria-label=\"Seguintes\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></button></div>",
+      "css": ".ds-dark { background: #262626; color: #fff; padding: 1.5rem; border-radius: 2rem; display: inline-block; } .ds-round { display: inline-grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: transparent; color: inherit; border: 1.5px solid currentColor; cursor: pointer; transition: background-color 0.2s cubic-bezier(0.16,1,0.3,1), color 0.2s cubic-bezier(0.16,1,0.3,1); } .ds-round:hover { background: #fff; color: #1c1c1c; } .ds-round:focus-visible { outline: 3px solid #fff; outline-offset: 3px; box-shadow: 0 0 0 8px #1c1c1c; } .ds-round[aria-disabled='true'] { opacity: 0.35; cursor: default; }"
+    },
+    {
+      "name": "Booking Bar",
+      "kind": "custom",
+      "refersTo": "bookbar",
+      "description": "White pill in the hero with three select fields and the book button.",
+      "html": "<form class=\"ds-bookbar\"><div class=\"ds-bb-field\"><label for=\"ds-s1\">O que procura</label><select id=\"ds-s1\"><option>Fisioterapia</option></select></div><div class=\"ds-bb-field\"><label for=\"ds-s2\">Onde</label><select id=\"ds-s2\"><option>Na clínica</option></select></div><button class=\"ds-bb-btn\" type=\"button\">Marcar</button></form>",
+      "css": ".ds-bookbar { display: grid; grid-template-columns: 1fr 1fr auto; align-items: center; background: #fff; color: #1c1c1c; border-radius: 999px; padding: 0.5rem; box-shadow: inset 0 0 0 1px #deded9; } .ds-bb-field { position: relative; padding: 0 1.25rem; min-height: 3.75rem; display: flex; flex-direction: column; justify-content: center; } .ds-bb-field + .ds-bb-field::before { content: ''; position: absolute; left: 0; top: 25%; bottom: 25%; width: 1px; background: #deded9; } .ds-bb-field:focus-within { box-shadow: inset 0 0 0 2px #1c1c1c; border-radius: 999px; } .ds-bb-field label { font: 600 1rem/1 'Albert Sans', system-ui, sans-serif; color: #555552; margin-bottom: 0.25rem; } .ds-bb-field select { appearance: none; border: 0; background: transparent; font: 500 1.0625rem/1.3 'Albert Sans', system-ui, sans-serif; color: #1c1c1c; outline: none; } .ds-bb-btn { min-height: 3.75rem; padding: 0 2.2rem; border: 0; border-radius: 999px; background: #ef8120; color: #1c1c1c; font: 600 1.125rem/1.15 'Albert Sans', system-ui, sans-serif; cursor: pointer; } .ds-bb-btn:hover { background: #f59a47; } .ds-bb-btn:focus-visible { outline: 3px solid #1c1c1c; outline-offset: 3px; }"
+    },
+    {
+      "name": "Place Tabs",
+      "kind": "nav",
+      "refersTo": "pill-tab",
+      "description": "Pill tablist that switches the place panel; selected tab fills ink.",
+      "html": "<div class=\"ds-pills\" role=\"tablist\"><button class=\"ds-pill\" role=\"tab\" aria-selected=\"true\">Na clínica</button><button class=\"ds-pill\" role=\"tab\" aria-selected=\"false\">Ao domicílio</button><button class=\"ds-pill\" role=\"tab\" aria-selected=\"false\">Em lares</button></div>",
+      "css": ".ds-pills { display: flex; flex-wrap: wrap; gap: 0.5rem; } .ds-pill { min-height: 2.75rem; padding: 0 1.25rem; border-radius: 999px; border: 1.5px solid #1c1c1c; background: transparent; color: #1c1c1c; font: 500 1.0625rem/1 'Albert Sans', system-ui, sans-serif; cursor: pointer; transition: background-color 0.2s cubic-bezier(0.16,1,0.3,1), color 0.2s cubic-bezier(0.16,1,0.3,1); } .ds-pill:hover { background: rgb(0 0 0 / 0.06); } .ds-pill[aria-selected='true'] { background: #1c1c1c; color: #fff; } .ds-pill:focus-visible { outline: 3px solid #1c1c1c; outline-offset: 3px; box-shadow: 0 0 0 8px #fff; }"
+    },
+    {
+      "name": "Choice Chips",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Radio and checkbox inputs dressed as 44px pills in forms.",
+      "html": "<div class=\"ds-chips\"><label class=\"ds-chip\"><input type=\"radio\" name=\"ds-para\" checked><span>Para mim</span></label><label class=\"ds-chip\"><input type=\"radio\" name=\"ds-para\"><span>Para outra pessoa</span></label></div>",
+      "css": ".ds-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; } .ds-chip { position: relative; display: inline-flex; } .ds-chip input { position: absolute; inset: 0; opacity: 0; margin: 0; width: 100%; height: 100%; cursor: pointer; } .ds-chip span { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1.1rem; border-radius: 999px; border: 1.5px solid #8f8f8a; background: #fff; color: #1c1c1c; font: 500 1rem/1 'Albert Sans', system-ui, sans-serif; transition: background-color 0.2s, color 0.2s, border-color 0.2s; } .ds-chip input:hover + span { border-color: #1c1c1c; } .ds-chip input:checked + span { background: #1c1c1c; border-color: #1c1c1c; color: #fff; } .ds-chip input:focus-visible + span { outline: 3px solid #1c1c1c; outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Ground-filled field with a 1.5px stroke; turns white with an ink outline on focus.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-nome\">Nome</label><input id=\"ds-nome\" class=\"ds-input\" type=\"text\" placeholder=\"O seu nome\"></div>",
+      "css": ".ds-field { display: grid; gap: 0.45rem; font-family: 'Atkinson Hyperlegible Next', system-ui, sans-serif; color: #1c1c1c; } .ds-field label { font-weight: 700; font-size: 1.125rem; } .ds-input { font: 400 1.125rem/1.6 'Atkinson Hyperlegible Next', system-ui, sans-serif; color: #1c1c1c; min-height: 3.25rem; padding: 0.7rem 1rem; background: #f6f6f4; border: 1.5px solid #8f8f8a; border-radius: 0.875rem; } .ds-input::placeholder { color: #6a6a66; } .ds-input:hover { border-color: #1c1c1c; } .ds-input:focus-visible { outline: 3px solid #1c1c1c; outline-offset: 2px; border-color: #1c1c1c; background: #fff; } .ds-input[aria-invalid='true'] { border-color: #a4161a; background: #fff5f5; }"
+    },
+    {
+      "name": "Intro Point",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Charcoal panel row: orange-ringed icon circle, bold white lead-in, soft copy.",
+      "html": "<div class=\"ds-panel\"><h3 class=\"ds-h\">O seu corpo <span>acompanha-o a vida toda.</span></h3><div class=\"ds-point\"><span class=\"ds-ring\"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 11l9-7 9 7v9H3z\"/></svg></span><p><strong>Onde precisar.</strong> Na clínica, em sua casa ou no lar.</p></div></div>",
+      "css": ".ds-panel { background: #262626; color: #fff; border-radius: 2rem; padding: 2rem; font: 400 1.125rem/1.6 'Atkinson Hyperlegible Next', system-ui, sans-serif; } .ds-h { margin: 0 0 1.5rem; font: 300 2.125rem/1.06 'Albert Sans', system-ui, sans-serif; letter-spacing: -0.025em; } .ds-h span { color: #9b9b97; } .ds-point { display: grid; grid-template-columns: 3rem 1fr; gap: 1.25rem; align-items: center; padding: 1.25rem 0; border-top: 1px solid rgb(255 255 255 / 0.14); color: #c9c9c5; } .ds-point p { margin: 0; } .ds-point strong { color: #fff; } .ds-ring { width: 3rem; height: 3rem; border-radius: 50%; display: grid; place-items: center; box-shadow: inset 0 0 0 1.5px #ef8120; color: #ef8120; }"
+    },
+    {
+      "name": "Phase Photo Card",
+      "kind": "card",
+      "refersTo": "card-service",
+      "description": "Photo link card under a dark scrim; arrow circle turns orange and rotates on hover.",
+      "html": "<a class=\"ds-phase\" href=\"#\"><span class=\"ds-go\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17L17 7M8 7h9v9\"/></svg></span><span class=\"ds-phase-body\"><span class=\"ds-phase-t\">Infância</span><span class=\"ds-phase-p\">Do primeiro passo ao passo seguro.</span></span></a>",
+      "css": ".ds-phase { position: relative; display: block; width: 22rem; min-height: 18rem; border-radius: 1.25rem; overflow: hidden; color: #fff; text-decoration: none; background: linear-gradient(180deg, rgb(0 0 0 / 0.25) 0%, rgb(0 0 0 / 0.6) 45%, rgb(0 0 0 / 0.85) 100%), #6a6a66; } .ds-phase-body { position: absolute; left: 0; right: 0; bottom: 0; padding: 2rem; display: grid; gap: 0.75rem; } .ds-phase-t { font: 300 2.125rem/1.06 'Albert Sans', system-ui, sans-serif; letter-spacing: -0.025em; } .ds-phase-p { font: 400 1.125rem/1.6 'Atkinson Hyperlegible Next', system-ui, sans-serif; } .ds-go { position: absolute; top: 1.25rem; right: 1.25rem; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: #fff; color: #1c1c1c; display: grid; place-items: center; transition: background-color 0.3s cubic-bezier(0.16,1,0.3,1), transform 0.3s cubic-bezier(0.16,1,0.3,1); } .ds-phase:hover .ds-go { background: #ef8120; transform: rotate(45deg); } .ds-phase:focus-visible { outline: 3px solid #1c1c1c; outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Treatment Room",
+    "overview": "A clinic you confirm before you call. The system is calm, photographic and spacious: real treatment photography carries the emotion, light-weight display type speaks softly and large, and the only loud thing on any screen is the way to book. Surfaces alternate between an off-white ground and deep charcoal panels with big rounded corners, so the page reads as a sequence of rooms rather than a stack of cards.\n\nDensity is low and deliberate. Sections breathe on a fluid section rhythm, headlines are split into two tones so the eye lands on the half that matters, and every interactive control is a pill or a circle. Color is almost entirely neutral; the logo orange is reserved for booking and for a handful of small accents on dark panels. Legibility is a first-class constraint, because the audience runs from young athletes to seniors and their families: body text is 18px in a hyperlegible face, and every target is at least 44px.\n\nThe world rejects the busy clinic template: no grids of icon cards, no stock trust badges, no decoration that competes with the photograph or the booking action.",
+    "keyCharacteristics": [
+      "Off-white ground (#f6f6f4) alternating with charcoal panels (#262626) at 2rem radii.",
+      "Light 300 Albert Sans display; two-tone headlines in ink plus a warm grey.",
+      "Atkinson Hyperlegible Next body at 18px, line-height 1.6.",
+      "Logo orange (#ef8120) on booking actions and small accents only.",
+      "Pill buttons, pill tabs, pill chips, circular icon buttons.",
+      "Full-bleed photography under a dark gradient; flat surfaces otherwise."
+    ],
+    "rules": [
+      {
+        "name": "The Booking Voice Rule",
+        "body": "Logo orange fills only booking actions. Elsewhere it appears as thin rings, small icons or a single chart bar, never as a section fill, a headline color or a non-booking button.",
+        "section": "colors"
+      },
+      {
+        "name": "The Orange-On-Light Rule",
+        "body": "On ground or paper, orange as text or icon is always orange-deep; the bright orange is used there only as a button fill under ink text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Tone Headline Rule",
+        "body": "Section and page headlines split into ink plus mute (on charcoal: white plus on-panel-mute). The muted half is the context, the ink half is the point; either half may come first. One split per headline, never three tones.",
+        "section": "typography"
+      },
+      {
+        "name": "The Light Display Rule",
+        "body": "Display, headline and title are weight 300. Weight comes from Albert Sans 500–600 only in controls, and from Atkinson 700 only for inline emphasis and caps labels.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Room Rule",
+        "body": "Surfaces never float. A panel is distinguished by its tone and its radius, not by a drop shadow; the only cast shadow is the mobile menu sheet.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** reserve logo orange (#ef8120) fills for booking actions, with ink text on top.",
+      "**Do** use orange-deep (#9c4a09) whenever orange must be text or an icon on a light surface.",
+      "**Do** split section headlines into ink plus mute (#6a6a66), or white plus on-panel-mute (#9b9b97) on charcoal.",
+      "**Do** set display, headline and title in Albert Sans 300, and body in Atkinson Hyperlegible Next at 1.125rem with line-height 1.6.",
+      "**Do** alternate ground (#f6f6f4) and charcoal (#262626) climates, with 2rem radii on section panels and 1.25rem on cards and photos.",
+      "**Do** make every control a pill (999px) and every icon-only control a circle, at least 2.75rem (44px) in both dimensions.",
+      "**Do** keep the focus ring: 3px ink outline at 3px offset with an 8px white halo on light, inverted (white outline, ink halo) on charcoal and over photography.",
+      "**Do** keep text at or above 4.5:1 (large display over photos at or above 3:1, checked against the real photo), and field and chip strokes at or above 3:1.",
+      "**Do** put photography under a dark gradient scrim whenever text sits on it.",
+      "**Do** honor prefers-reduced-motion by removing transitions, animations, reveals and smooth scrolling."
+    ],
+    "donts": [
+      "**Don't** use logo orange as a section background, headline color or fill for a non-booking button.",
+      "**Don't** set bright orange (#ef8120) text or icons on ground or paper; it fails contrast there.",
+      "**Don't** set headlines heavier than 300 or use a third tone in a headline.",
+      "**Don't** set any text below 1rem.",
+      "**Don't** add drop shadows to panels or cards; depth comes from tone, radius and photography.",
+      "**Don't** build grids of icon cards or use stock trust badges; icons stay small line icons inside rings, pills or the proof strip.",
+      "**Don't** apply the scroll reveal beyond the phase photo cards."
+    ]
+  }
+}

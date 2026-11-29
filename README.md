@@ -10,7 +10,16 @@ python3 -m http.server 8000
 
 - `index.html`: herói com barra de marcação, apresentação, fases da vida, especialidades (carrossel), saúde pélvica, onde tratamos (clínica, domicílio, lares), números, perguntas frequentes, lares e empresas.
 - `marcar.html`: pedido de marcação (aceita `?servico=`, `?local=` e `?para=` vindos da barra do topo e dos botões).
+- `artigos.html`: lista de artigos com filtros por tema (Saúde pélvica, Seniores, Postura e dor).
+- `artigo-*.html`: um ficheiro por artigo.
 - `lares.html`: proposta para lares e centros de dia, com pedido de dossier ou demonstração.
+
+## Como acrescentar um artigo
+
+1. Copiar um dos ficheiros `artigo-*.html` e dar-lhe um nome novo, por exemplo `artigo-postura-no-carro.html`.
+2. Trocar o título (no `<title>`, na `meta description` e no `<h1>`), a data, a categoria, o tempo de leitura, a fotografia, o texto e as fontes.
+3. Em `artigos.html`, copiar um bloco `<article class="post" data-cat="...">` e apontá-lo para o ficheiro novo. O `data-cat` tem de ser `pelvica`, `seniores` ou `postura` (ou um tema novo, juntando também o botão de filtro).
+4. Cada artigo deve ser revisto pelo profissional da área e não pode prometer resultados (regras da ERS).
 
 ## Notas
 

@@ -79,6 +79,26 @@
     });
   }
 
+  // Artigos: filtrar por tema
+  var filters = document.querySelector('[data-filters]');
+  if (filters) {
+    var posts = Array.prototype.slice.call(document.querySelectorAll('[data-posts] .post'));
+    var count = document.querySelector('[data-filter-status]');
+    filters.addEventListener('click', function (e) {
+      var btn = e.target.closest('[data-filter]');
+      if (!btn) return;
+      var cat = btn.getAttribute('data-filter');
+      filters.querySelectorAll('[data-filter]').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      var shown = 0;
+      posts.forEach(function (p) {
+        var on = cat === 'todos' || p.getAttribute('data-cat') === cat;
+        p.hidden = !on;
+        if (on) shown++;
+      });
+      if (count) count.textContent = shown === 1 ? '1 artigo' : shown + ' artigos';
+    });
+  }
+
   // Aparecer suavemente ao entrar no ecrã
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && items.length) {

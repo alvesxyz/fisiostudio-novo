@@ -24,6 +24,7 @@ python3 -m http.server 8000
 ## Notas
 
 - **Fotografias provisórias**, do Unsplash (licença Unsplash). Trocar pelas fotografias reais da clínica e da equipa em `assets/img/`, mantendo os nomes dos ficheiros.
+- A subscrição da newsletter está no rodapé de todas as páginas e envia o email do subscritor para fisiostudioab@gmail.com (assunto "Subscrição da newsletter"). Guardar estes emails numa lista (por exemplo no Mailchimp ou Brevo) e incluir uma forma de cancelar em cada envio.
 - Os formulários enviam para fisiostudioab@gmail.com através do FormSubmit (formsubmit.co, sem conta). No primeiro envio chega um email de ativação a essa caixa: clicar uma vez em "Activate Form".
 - O rodapé não mostra o n.º da licença de funcionamento (não disponível); o Reg. ERS 1058/2016 pede-o na publicidade em saúde.
 - Equipa apresentada por especialidade, sem nomes nem cédulas.

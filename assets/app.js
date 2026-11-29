@@ -211,7 +211,8 @@
       if (form.elements._honey && form.elements._honey.value) return;
 
       var data = collect();
-      var who = form.elements.instituicao ? form.elements.instituicao.value.trim() : form.elements.nome.value.trim();
+      var pick = function (n) { return form.elements[n] && form.elements[n].value ? form.elements[n].value.trim() : ''; };
+      var who = pick('instituicao') || pick('nome') || pick('news_email');
       var subject = (form.getAttribute('data-subject') || 'Pedido pelo site') + ' - ' + who;
       var fallback = mailtoFrom(subject, data);
       var payload = Object.assign({ _subject: subject, _template: 'table', _captcha: 'false' }, data);

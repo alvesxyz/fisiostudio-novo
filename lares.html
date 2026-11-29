@@ -6,7 +6,7 @@
   <title>Fisioterapia para lares e centros de dia · FisioStudio</title>
   <meta name="description" content="Fisioterapia regular em lares e centros de dia de Leiria: mobilidade, prevenção de quedas e sessões de grupo. Peça o dossier ou uma sessão de demonstração.">
   <meta name="theme-color" content="#262626">
-  <link rel="stylesheet" href="assets/styles.css?v=3">
+  <link rel="stylesheet" href="assets/styles.css?v=4">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -131,6 +131,24 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
+    <div class="newsletter">
+      <div>
+        <h2 id="news-titulo"><span class="mute">Receba os nossos</span> artigos e novidades</h2>
+        <p>Um email por mês, no máximo, com artigos de saúde, novidades da clínica e o podcast. Pode cancelar a qualquer momento.</p>
+      </div>
+      <form class="newsletter__form" data-form data-subject="Subscrição da newsletter" data-success="Subscrição recebida. Obrigado! Pode cancelar a qualquer momento respondendo a um dos nossos emails." novalidate aria-labelledby="news-titulo">
+        <div class="newsletter__row">
+          <label class="visually-hidden" for="news-email">Email</label>
+          <input id="news-email" name="news_email" type="email" autocomplete="email" placeholder="O seu email" data-label="Email" required aria-describedby="erro-news_email">
+          <button class="btn btn--book" type="submit">Subscrever</button>
+        </div>
+        <p class="error" id="erro-news_email" hidden>Indique um email válido, por exemplo nome@exemplo.pt.</p>
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="visually-hidden" aria-hidden="true">
+        <label class="consent"><input type="checkbox" name="news_consent" value="sim" data-label="Consentimento" data-value="Sim" required aria-describedby="erro-news_consent"> Aceito receber a newsletter da FisioStudio por email. O pedido é enviado através do serviço FormSubmit.</label>
+        <p class="error" id="erro-news_consent" hidden>Para subscrever, precisamos do seu consentimento.</p>
+        <p class="form-status" role="status" tabindex="-1"></p>
+      </form>
+    </div>
     <div class="footer-grid">
       <div>
         <a class="footer-logo" href="index.html"><img src="assets/logo.png" alt="FisioStudio, gabinete de fisioterapia. Página inicial" width="92" height="88"></a>
@@ -178,6 +196,6 @@
     </div>
   </div>
 </footer>
-<script src="assets/app.js?v=3" defer></script>
+<script src="assets/app.js?v=4" defer></script>
 </body>
 </html>

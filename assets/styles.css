@@ -126,7 +126,7 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 .nav a:hover { background: rgb(255 255 255 / 0.14); }
 .site-header.is-solid .nav a:hover { background: rgb(0 0 0 / 0.06); }
 .nav a { white-space: nowrap; }
-@media (max-width: 80rem) { .nav a { padding: 0 0.6rem; font-size: 1rem; } .site-header .wrap { gap: 1rem; } }
+@media (max-width: 96rem) { .nav a { padding: 0 0.6rem; font-size: 1rem; } .site-header .wrap { gap: 1rem; } }
 .nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; }
 .header-actions { display: flex; align-items: center; gap: 0.5rem; }
 .phone-pill { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; padding: 0 1.1rem; border-radius: var(--r-pill); background: rgb(0 0 0 / 0.28); text-decoration: none; font: 500 1.0625rem/1 var(--display); color: inherit; }
@@ -141,7 +141,7 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
   .phone-pill span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .phone-pill { width: 2.75rem; padding: 0; justify-content: center; }
 }
-@media (max-width: 72rem) {
+@media (max-width: 82rem) {
   .site-header .wrap { min-height: 4.5rem; gap: 0.5rem; }
   .brand { font-size: 1.125rem; padding: 0.3rem 0.8rem 0.3rem 0.4rem; }
   .brand img { height: 1.9rem; }
@@ -399,8 +399,8 @@ fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 0.25rem; }
 .evidence p { margin-top: 1.25rem; color: var(--ink-soft); }
 @media (max-width: 56rem) { .evidence { grid-template-columns: 1fr; } }
 .offer { margin-top: 3rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; counter-reset: o; }
-.offer > div { border-top: 2px solid var(--ink); padding: 1.5rem 1rem 0 0; counter-increment: o; }
-.offer > div::before { content: counter(o, decimal-leading-zero); display: block; font: 300 1.0625rem/1 var(--display); color: var(--orange-deep); margin-bottom: 2.5rem; }
+.offer > div, .offer > li { border-top: 2px solid var(--ink); padding: 1.5rem 1rem 0 0; counter-increment: o; }
+.offer > div::before, .offer > li::before { content: counter(o, decimal-leading-zero); display: block; font: 300 1.0625rem/1 var(--display); color: var(--orange-deep); margin-bottom: 2.5rem; }
 .offer h3 { font-size: var(--step-2); margin-bottom: 0.75rem; }
 .offer p { color: var(--ink-soft); }
 @media (max-width: 64rem) { .offer { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -504,3 +504,12 @@ fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 0.25rem; }
 .place__step p { color: #fff; font-size: var(--step-0); }
 .place__why { grid-column: 1 / -1; padding-top: 1.25rem; border-top: 1px solid rgb(255 255 255 / 0.14); }
 .place__why .src { color: var(--on-panel-mute); white-space: nowrap; }
+
+/* ---------- Pediatria ---------- */
+ol.offer { list-style: none; padding: 0; }
+.checks { list-style: none; margin: 2rem 0 0; padding: 0; }
+.checks li { position: relative; padding: 1rem 0 1rem 2.25rem; border-top: 1px solid var(--line); color: var(--ink); font-size: var(--step-1); }
+.checks li:last-child { border-bottom: 1px solid var(--line); }
+.checks li::before { content: ""; position: absolute; left: 0.1rem; top: 1.35rem; width: 1.1rem; height: 0.6rem; border-left: 2px solid var(--orange-deep); border-bottom: 2px solid var(--orange-deep); transform: rotate(-45deg); }
+.aside-card .mt { margin-top: 1.25rem; color: #fff; font-weight: 700; }
+.pelvic__img--wide { aspect-ratio: 4 / 3; }

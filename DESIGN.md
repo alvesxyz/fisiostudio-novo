@@ -101,7 +101,7 @@ rounded:
   pill: "999px"
 spacing:
   gutter: "clamp(1rem, 0.4rem + 3vw, 3.5rem)"
-  section: "clamp(4rem, 2.5rem + 6vw, 8.5rem)"
+  section: "clamp(3rem, 2rem + 4vw, 6rem)"
   max: "82rem"
   grid-gap: "1.25rem"
 components:
